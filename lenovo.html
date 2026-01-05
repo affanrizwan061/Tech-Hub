@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenovo | Tech Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+               *{
+    padding: 0;
+    margin: 0;
+}
+header{
+    width: 100%;
+    height: 40px;
+    background-color: black;
+}
+header h4{
+    color: white;
+    text-align: center;
+    padding-top: 8px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+}
+nav{
+    width: 100%;
+}
+.navbar-brand{
+    font-size: 30px !important;
+    font-weight: bold;
+    color: #007aff !important;
+}
+.navbar-nav li{
+    padding-left: 6px;
+    font-size: 18px;
+}
+.navbar-nav li a:hover{
+    color: #007aff !important;
+    text-decoration: underline;
+}
+#login a{
+    padding-left: 160px;
+}
+#login1 a{
+    padding-left: 30px;
+}
+.one{
+  width: 100%;
+  height: 230px;
+  background-color: #0d1b2a;
+}
+.one h1{
+  color: white;
+  text-align: center;
+  padding-top: 80px;
+  font-size: 70px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.two{
+  width: 100%;
+  height: 200px;
+  background-color: #fff;
+}
+.two h2{
+  color: #007aff;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 50px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.names{
+  width: 100%;
+  height: 60px;
+}
+.names ul li{
+  list-style-type: none;
+  float: left;
+  padding-left: 320px;
+  padding-top: 10px;
+  line-height: 60px;
+  font-size: 25px;
+  color: #0d1b2a;
+  font-weight: bold;
+}
+.names ul li:hover{
+  color: #007aff;
+  transition: 0.1s ease-in-out;
+}
+#my-link{
+    color: #007aff;
+}
+.three{
+  width: 100%;
+  height: 980px;
+  background-color: #f2f2f2;
+}
+.three h2{
+  color: #007aff;
+  text-align: center;
+  padding-top: 30px;
+  font-size: 50px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#cards{
+    width: 23%;
+    height: 350px;
+    margin-left: 25px;
+    margin-top: 30px;
+    background-color: #b8a9a92a;
+    border-radius: 20px;
+}
+#cards:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    cursor: pointer;
+}
+.text{
+  width: 100%;
+  height: 20%;
+}
+.text h4{
+  text-align: center;
+  padding-top: 35px;
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.text h6{
+  text-align: center;
+  font-size: 20px;
+  color: green;
+}
+.pic{
+  width: 100%;
+  height: 60%;
+}
+.pic h5{
+    padding-top: 60px;
+    text-align: center;
+}
+.bt{
+  width: 100%;
+  height: 20%;
+}
+.bt button{
+  width: 80%;
+  height: 60%;
+  margin-left: 30px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 40px;
+  background-color: #007aff;
+  color: white;
+}
+.bt button:hover{
+  background-color: #005bb5;
+}
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: #1f2937;
+    margin-top: 20px;
+}
+#cards3{
+    width: 22%;
+    height: 250px;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+#cards3 h2{
+    padding-left: 30px;
+    padding-top: 20px;
+    color: #007aff;
+}
+#cards3 h5{
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    font-weight: 400;
+    color: white;
+}
+#cards3 h4{
+    padding-left: 40px;
+    padding-top: 30px;
+    font-size: 20px;
+    color: #9ca3af;
+}
+#cards3 ul li {
+    padding-top: 15px;
+}
+#cards3 a{
+    text-decoration: none;
+    color: white;
+    list-style: none;
+    transition: color 0.3s ease;
+}
+#cards3 a:hover {
+  color: #007aff;
+}
+.bottom{
+  margin-top: 10px;
+  border-top: 1px solid #1f2937;
+  text-align: center;
+  padding-top: 18px;
+}
+.bottom p {
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+/* Media Queries for Responsive Design */
+
+/* Large tablets and small laptops */
+@media (max-width: 1199px) {
+    #cards {
+        width: 30%;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    
+    #cards3 {
+        width: 25%;
+        margin-left: 30px;
+    }
+    
+    .names ul li {
+        padding-left: 200px;
+        font-size: 22px;
+    }
+    
+    .three {
+        height: auto;
+        padding-bottom: 40px;
+    }
+    
+    .one h1 {
+        font-size: 60px;
+    }
+    
+    .two h2, .three h2 {
+        font-size: 45px;
+    }
+    
+    #cards {
+        height: 380px;
+    }
+    
+    .pic h5 {
+        padding-top: 40px;
+        font-size: 16px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 991px) {
+    .navbar-nav li {
+        font-size: 16px;
+        padding-left: 3px;
+    }
+    
+    #login a {
+        padding-left: 80px;
+    }
+    
+    #login1 a {
+        padding-left: 15px;
+    }
+    
+    .one {
+        height: 200px;
+    }
+    
+    .one h1 {
+        font-size: 50px;
+        padding-top: 70px;
+    }
+    
+    .two {
+        height: 180px;
+    }
+    
+    .two h2 {
+        font-size: 40px;
+        padding-top: 15px;
+    }
+    
+    .names {
+        height: 50px;
+    }
+    
+    .names ul li {
+        padding-left: 120px;
+        font-size: 20px;
+        line-height: 50px;
+        padding-top: 0;
+    }
+    
+    .three h2 {
+        font-size: 40px;
+        padding-top: 25px;
+    }
+    
+    #cards {
+        width: 45%;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 30px;
+        height: 400px;
+    }
+    
+    .text h4 {
+        font-size: 26px;
+        padding-top: 25px;
+    }
+    
+    .text h6 {
+        font-size: 18px;
+    }
+    
+    .pic h5 {
+        padding-top: 30px;
+        font-size: 15px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .bt button {
+        height: 45px;
+        font-size: 16px;
+    }
+    
+    #cards3 {
+        width: 45%;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 30px;
+        height: auto;
+        min-height: 250px;
+    }
+    
+    #cards3 h2,
+    #cards3 h4,
+    #cards3 h5 {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    #cards3 ul {
+        padding-left: 15px;
+    }
+    
+    footer {
+        height: auto;
+        padding-bottom: 20px;
+    }
+    
+    .three {
+        height: auto;
+    }
+}
+
+/* Mobile landscape */
+@media (max-width: 767px) {
+    .navbar-brand {
+        font-size: 24px !important;
+        margin-left: 15px !important;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+        padding-top: 15px;
+    }
+    
+    .navbar-nav .nav-item {
+        margin-bottom: 8px;
+    }
+    
+    .navbar-nav .nav-link {
+        margin: 0 !important;
+        padding: 10px !important;
+    }
+    
+    #login a,
+    #login1 a {
+        padding-left: 0 !important;
+        display: inline-block;
+        width: 100px;
+        margin: 0 auto !important;
+    }
+    
+    header h4 {
+        font-size: 14px;
+        padding: 10px 5px;
+    }
+    
+    .one {
+        height: 150px;
+    }
+    
+    .one h1 {
+        font-size: 40px;
+        padding-top: 60px;
+    }
+    
+    .two {
+        height: 140px;
+    }
+    
+    .two h2 {
+        font-size: 32px;
+        padding-top: 10px;
+    }
+    
+    .names {
+        height: 40px;
+    }
+    
+    .names ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .names ul li {
+        float: none;
+        padding: 0 20px;
+        font-size: 18px;
+        line-height: 40px;
+        text-align: center;
+    }
+    
+    .three h2 {
+        font-size: 30px;
+        padding-top: 20px;
+        margin-bottom: 20px;
+    }
+    
+    #cards {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        height: 380px;
+        margin-bottom: 25px;
+    }
+    
+    .text h4 {
+        font-size: 22px;
+        padding-top: 20px;
+    }
+    
+    .text h6 {
+        font-size: 16px;
+    }
+    
+    .pic h5 {
+        padding-top: 20px;
+        font-size: 14px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .bt button {
+        width: 85%;
+        margin-left: 7.5%;
+        height: 50px;
+        font-size: 16px;
+    }
+    
+    #cards3 {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    
+    #cards3 h2 {
+        font-size: 28px;
+        padding-left: 0;
+    }
+    
+    #cards3 h4 {
+        font-size: 18px;
+        padding-top: 20px;
+        padding-left: 0;
+    }
+    
+    #cards3 h5 {
+        font-size: 16px;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    #cards3 ul {
+        padding-left: 0;
+        display: inline-block;
+        text-align: left;
+    }
+    
+    footer {
+        height: auto;
+    }
+    
+    .bottom {
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    
+    .three {
+        height: auto;
+        padding-bottom: 30px;
+    }
+}
+
+/* Mobile portrait */
+@media (max-width: 575px) {
+    .navbar-brand {
+        font-size: 22px !important;
+        margin-left: 10px !important;
+    }
+    
+    .one h1 {
+        font-size: 36px;
+        padding-top: 55px;
+    }
+    
+    .two h2 {
+        font-size: 28px;
+    }
+    
+    .names ul li {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+    
+    .three h2 {
+        font-size: 26px;
+        padding-top: 15px;
+    }
+    
+    #cards {
+        height: 360px;
+        width: 95%;
+    }
+    
+    .text h4 {
+        font-size: 20px;
+        padding-top: 15px;
+    }
+    
+    .text h6 {
+        font-size: 16px;
+    }
+    
+    .pic h5 {
+        font-size: 13px;
+        padding-top: 15px;
+    }
+    
+    .bt button {
+        height: 45px;
+        font-size: 15px;
+    }
+    
+    footer {
+        padding-top: 20px;
+    }
+    
+    #cards3 {
+        width: 95%;
+        margin-bottom: 30px;
+    }
+    
+    #cards3 h2 {
+        font-size: 26px;
+    }
+    
+    #cards3 h4 {
+        font-size: 17px;
+    }
+    
+    .bottom p {
+        font-size: 0.75rem;
+        padding: 0 10px;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 375px) {
+    .one h1 {
+        font-size: 32px;
+        padding-top: 50px;
+    }
+    
+    .one {
+        height: 130px;
+    }
+    
+    .two h2, .three h2 {
+        font-size: 24px;
+    }
+    
+    .two {
+        height: 120px;
+    }
+    
+    .names ul li {
+        font-size: 14px;
+        padding: 0 12px;
+    }
+    
+    #cards {
+        height: 340px;
+    }
+    
+    .text h4 {
+        font-size: 18px;
+        padding-top: 10px;
+    }
+    
+    .text h6 {
+        font-size: 15px;
+    }
+    
+    .pic h5 {
+        font-size: 12px;
+        padding-top: 10px;
+    }
+    
+    #cards3 h2 {
+        font-size: 24px;
+    }
+    
+    #cards3 h5 {
+        font-size: 15px;
+    }
+    
+    #cards3 ul {
+        font-size: 15px;
+    }
+    
+    .bt button {
+        height: 40px;
+        font-size: 14px;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 320px) {
+    .one h1 {
+        font-size: 28px;
+    }
+    
+    .two h2, .three h2 {
+        font-size: 22px;
+    }
+    
+    .names ul li {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+    
+    #cards {
+        height: 320px;
+        padding: 10px;
+    }
+    
+    .text h4 {
+        font-size: 16px;
+    }
+    
+    .pic h5 {
+        font-size: 11px;
+    }
+    
+    #cards3 {
+        width: 100%;
+        padding: 0 10px;
+    }
+    
+    .bt button {
+        font-size: 13px;
+    }
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light .navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand mx-5" href="index.html">Tech Hub</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mx-5 mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="mobile.html">Mobiles</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="laptops.html">Laptops</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="accessories.html">Accessories</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="watches.html">Smart Watches</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active mx-3" aria-current="page" href="contactus.html">Contact Us</a>
+        </li>
+        <li class="nav-item" id="login">
+          <a class="nav-link active " aria-current="page" href="login.html">Login</a>
+        </li>
+        <li class="nav-item" id="login1">
+          <a class="nav-link active " aria-current="page" href="signup.html">Sign Up</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="one">
+  <h1>Lenovo</h1>
+</div>
+
+<div class="two">
+  <h2>Brands</h2>
+  <div class="names">
+    <ul>
+     <a href="lenovo.html"><li id="my-link">Lenovo</li></a>
+      <a href="hp.html"><li>hp</li></a>
+      <a href="dell.html"><li>Dell</li></a>
+    </ul>
+  </div>
+</div>
+
+<div class="three">
+  <h2>For Home  & Work</h2>
+  <div class="row">
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo IdeaPad Slim 3</h4>
+        <h6> $378</h6>
+      </div>
+      <div class="pic">
+        <h5>Raptor Lake-13th Gen Core i3 1315u Processor 8-GB 256GB SSD Intel Integrated Graphics 15.6" Full HD 1080p AG 250nits Display TPM2.0</h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo V15 G4</h4>
+        <h6>$382</h6>
+      </div>
+      <div class="pic">
+        <h5> Raptor Lake - 13th Gen Core i3 Hexa-core (6 Core) Processor 8-GB 256-GB SSD Intel Integrated GC 15.6" Full HD 1080p Display Dolby Audio TPM2.0</h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo V15 G5</h4>
+        <h6>$400</h6>
+      </div>
+      <div class="pic">
+        <h5> Raptor Lake - 13th Gen Core i3 1315U Processor 8-GB 256-GB SSD Intel UHD Integrated GC 15.6" Full HD 1080p Display TPM2.0 </h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo ThinkBook 16 G6</h4>
+        <h6>$512</h6>
+      </div>
+      <div class="pic">
+        <h5>Raptor Lake - 13th Gen Intel Core i3 1315U 6-Core Processor 8-GB 512-GB SSD Intel UHD Graphics 16" WUXGA 1200p IPS AG Display Dolby Audio Backlit KB FP Reader TPM 2.0</h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+  </div>
+
+  <h2>Gaming Laptops</h2>
+  <div class="row">
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo LOQ 15</h4>
+        <h6> $946</h6>
+      </div>
+      <div class="pic">
+        <h5> 13th Gen Core i5 13450HX Processor 16-GB 512-GB SSD 8-GB NVIDIA GeForce RTX 5050 GDDR7 GC 15.6" FHD 1080p IPS 300nits AG 144Hz G-Sync Display Nahimic Audio BKB TPM2.0 W11</h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo LOQ 15</h4>
+        <h6>$1,214</h6>
+      </div>
+      <div class="pic">
+        <h5>13th Gen Core i7 13650HX Processor 24-GB 512-GB SSD 8-GB NVIDIA GeForce RTX 5050 GDDR7 GC 15.6" FHD 1080p IPS 300nits AG 144Hz G-Sync Di</h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo Legion 5 15</h4>
+        <h6>$1,304</h6>
+      </div>
+      <div class="pic">
+        <h5>AMD Ryzen™ 7 260 Processor 16-GB 512-GB SSD 8-GB NVIDIA GeForce RTX 5060 GDDR7 GC 15.1" WQXGA 1600p OLED 165Hz Dolby Vision Display Nahimic Audio 24-Zone RGB BKB W11</h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+    <div class="col-lg-3" id="cards">
+      <div class="text">
+        <h4>Lenovo Legion Pro 7 </h4>
+        <h6>$5,270</h6>
+      </div>
+      <div class="pic">
+        <h5>Arrow Lake - Intel Core Ultra 9 275HX Processor 64-GB 2-TB SSD 24-GB NVIDIA GeForce RTX5090 GDDR7 GC 16" WQXGA 1600p OLED 240Hz G-Sync Display Nahimic Audio Per-key RGB BKB </h5>
+      </div>
+      <div class="bt">
+        <a href="contactus.html"><button>Buy Now</button></a>
+      </div>
+    </div>
+  </div>
+  
+</div>
+    
+
+<footer>
+      <div class="row">
+        <div class="col-lg-3" id="cards3">
+          <h2>Tech Hub</h2>
+          <h5>Tech Hub is your trusted store for original Smartphones ,Laptops, Smart watches and premium
+        mobile accessories. Quality products, best prices, and reliable service.</h5>
+        </div>
+        <div class="col-lg-3" id="cards3">
+          <h4>Quick Links</h4>
+          <ul>
+            <a href="#"><li>Home</li></a>
+            <a href="aboutus.html"><li>About Us</li></a>
+            <a href="login.html"><li>Login</li></a>
+            <a href="signup.html"><li>Sign Up</li></a>
+          </ul>
+        </div>
+        <div class="col-lg-3" id="cards3">
+          <h4>Shop by Category</h4>
+          <ul>
+          <a href="mobile.html"><li id="sbc">Mobiles</li></a>
+          <a href="laptops.html"><li id="sbc">Laptops</li></a>
+          <a href="accessories.html"><li id="sbc">Accessories</li></a>
+          <a href="watches.html"><li id="sbc">Smart Watches</li></a>
+          </ul>
+        </div>
+        <div class="col-lg-3" id="cards3">
+          <h4>Contact Us</h4>
+          <h5>Email: techhub@gmail.com</h5>
+          <h5>Phone: +92 7492759394</h5>
+        </div>
+      </div>
+      <div class="bottom">
+        <p>© 2025 Tech Hub. All Rights Reserved.</p>
+      </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>

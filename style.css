@@ -1,0 +1,776 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    width: 100%;
+    height: 40px;
+    background-color: black;
+}
+header h4{
+    color: white;
+    text-align: center;
+    padding-top: 8px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+}
+.navbar-brand{
+    font-size: 30px !important;
+    font-weight: bold;
+    color: #007aff !important;
+}
+.navbar-nav li{
+    padding-left: 6px;
+    font-size: 18px;
+}
+.navbar-nav li a:hover{
+    color: #007aff !important;
+    text-decoration: underline;
+}
+#login a{
+    padding-left: 160px;
+}
+#login1 a{
+    padding-left: 30px;
+}
+.carousel-inner{
+    width: 100%;
+    height: 620px !important;
+}
+.carousel-inner img{
+    width: 100%;
+    height: 620px !important;
+    background-size: cover;
+}
+.one{
+    width: 100%;
+    height: 850px;
+    background-color: #f2f2f2;
+}
+.one h1{
+    text-align: center;
+    padding-top: 30px;
+    color: #007aff ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#cards{
+    width: 23%;
+    height: 600px;
+    margin-left: 25px;
+    margin-top: 30px;
+    background-color: #b8a9a92a;
+    border-radius: 20px;
+}
+#cards:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    cursor: pointer;
+}
+.text{
+    width: 100%;
+    height: 20%;
+}
+.text h3{
+    text-align: center;
+    padding-top: 20px;
+}
+.one button{
+    margin-left: 40%;
+    margin-top: 10px;
+}
+.image{
+    width: 100%;
+    height: 80%;
+}
+.image img{
+    width: 100%;
+    height: 80%;
+    margin-top: 40px;
+    background-size: cover;
+}
+#one-btn{
+    width: 100px !important;
+    border-radius: 10px;
+    margin-left: 750px;
+    margin-top: 30px;
+}
+#one-btn:hover{
+    background-color: #000000c2;
+}
+.two{
+    width: 100%;
+    height: 600px;
+    background-color: #f2f2f2;
+    color: black;
+}
+.two h2{
+    text-align: center;
+    padding-top: 40px;
+    font-size: 40px;
+    color: #007aff ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.two h5{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 200px;
+    margin-right: 200px;
+    line-height: 1.6;
+}
+.two button{
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+}
+.two a{
+    text-decoration: none;
+}
+.three{
+    width: 100%;
+    height: 1000px;
+    background-color: #f2f2f2;
+}
+.three h1{
+    text-align: center;
+    padding-top: 40px;
+    color: #007aff ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#cards1{
+    width: 45%;
+    height: 400px;
+    margin-left: 50px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+.back{
+    width: 44%;
+    height: 400px;
+     border-radius: 20px;
+    position: absolute;
+}
+.back img{
+    width: 100%;
+    height: 400px;
+     border-radius: 20px;
+    background-size: cover;
+}
+.front{
+    width: 100%;
+    height: 400px;
+     border-radius: 20px;
+     background-color: rgba(0, 0, 0, 0.527);
+    position: relative;
+}
+.front h2{
+    color: white;
+    text-align: center;
+    padding-top: 170px;
+    font-size: 50px;
+}
+.front:hover{
+    background-color: rgba(0, 0, 0, 0.63);
+    cursor: pointer;
+}
+.front:hover h2{
+    color: #007aff ;
+}
+.four{
+    width: 100%;
+    height: 900px;
+    background-color: #f2f2f2;
+}
+.four h1{
+    text-align: center;
+    padding-top: 40px;
+    color: #007aff ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#cards2{
+    width: 270px;
+    height: 200px;
+    margin-left: 200px;
+    margin-top: 40px;
+    border-radius: 20px;;
+}
+#cards2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;;
+}
+#cards2:hover{
+    cursor: pointer;
+}
+.client-reviews {
+  padding: 80px 8%;
+  background: #f2f2f2;
+  color: #ffffff;
+  text-align: center;
+}
+.reviews-title {
+  font-size: 2.3rem;
+  margin-bottom: 45px;
+  color: #007aff;
+  font-weight: 600;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.reviews-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+}
+.review-box {
+  background: #0d1b2a;
+  padding: 28px;
+  max-width: 320px;
+  margin-left: 90px;
+  border-radius: 14px;
+  border: 1px solid #1f2937;
+  transition: all 0.3s ease;
+}
+.review-box:hover {
+  transform: translateY(-5px);
+  border-color: #007aff;
+  cursor: pointer;
+}
+.review-box p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #d1d5db;
+  margin-bottom: 18px;
+}
+.review-box h4 {
+  font-size: 1.05rem;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: #1f2937;
+    margin-top: 20px;
+}
+#cards3{
+    width: 22%;
+    height: 250px;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+#cards3 h2{
+    padding-left: 30px;
+    padding-top: 20px;
+    color: #007aff;
+}
+#cards3 h5{
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    font-weight: 400;
+    color: white;
+}
+#cards3 h4{
+    padding-left: 40px;
+    padding-top: 30px;
+    font-size: 20px;
+    color: #9ca3af;
+}
+#cards3 ul li {
+    padding-top: 15px;
+}
+#cards3 a{
+    text-decoration: none;
+    color: white;
+    list-style: none;
+    transition: color 0.3s ease;
+}
+#cards3 a:hover {
+  color: #007aff;
+}
+.bottom{
+  margin-top: 10px;
+  border-top: 1px solid #1f2937;
+  text-align: center;
+  padding-top: 18px;
+}
+.bottom p {
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+/* ... your existing CSS code ... */
+
+.four{
+    width: 100%;
+    height: auto; /* Changed from 900px to auto */
+    background-color: #f2f2f2;
+    padding-bottom: 50px; /* Added padding */
+}
+.four h1{
+    text-align: center;
+    padding-top: 40px;
+    color: #007aff ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 30px; /* Added margin */
+}
+.four .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1200px; /* Added max-width */
+}
+#cards2{
+    width: 300px;
+    height: 200px;
+    margin: 20px;
+    border-radius: 20px;
+}
+#cards2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: contain; /* Added for better image scaling */
+}
+#cards2:hover{
+    cursor: pointer;
+    transform: scale(1.05); /* Added hover effect */
+    transition: transform 0.3s ease;
+}
+
+/* ... rest of your existing CSS ... */
+
+/* Responsive Media Queries */
+@media (max-width: 1200px) {
+    .one, .three, .four {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    #cards {
+        width: 22%;
+        margin-left: 20px;
+    }
+    #one-btn {
+        margin-left: 650px;
+    }
+    .two h5 {
+        margin-left: 150px;
+        margin-right: 150px;
+    }
+    #cards1 {
+        width: 44%;
+        margin-left: 40px;
+    }
+    /* Updated four section */
+    .four .row {
+        max-width: 1000px;
+    }
+    #cards2 {
+        width: 280px;
+        margin: 15px;
+    }
+    .review-box {
+        margin-left: 60px;
+    }
+    #login a {
+        padding-left: 100px;
+    }
+    #login1 a {
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar-nav li {
+        font-size: 16px;
+    }
+    #login a {
+        padding-left: 50px;
+    }
+    .carousel-inner, .carousel-inner img {
+        height: 500px !important;
+    }
+    .one h1, .two h2, .three h1, .four h1, .reviews-title {
+        font-size: 35px;
+    }
+    #cards {
+        width: 45%;
+        margin-left: 4%;
+        margin-bottom: 20px;
+        height: 550px;
+    }
+    .row .col-lg-3 {
+        width: 50%;
+    }
+    .image img {
+        margin-top: 30px;
+    }
+    #one-btn {
+        margin-left: 45%;
+        width: 120px !important;
+        height: 45px;
+        font-size: 18px;
+    }
+    .two {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    .two h5 {
+        margin-left: 80px;
+        margin-right: 80px;
+        font-size: 18px;
+    }
+    #cards1 {
+        width: 90%;
+        margin-left: 5%;
+        margin-bottom: 20px;
+    }
+    .back, .front {
+        width: 100%;
+    }
+    .front h2 {
+        padding-top: 150px;
+        font-size: 40px;
+    }
+    .three {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    /* Updated four section for tablet */
+    .four .row {
+        max-width: 800px;
+    }
+    #cards2 {
+        width: 240px;
+        height: 180px;
+        margin: 15px;
+    }
+    .four {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    .review-box {
+        max-width: 280px;
+        margin-left: 30px;
+        margin-bottom: 20px;
+    }
+    .client-reviews {
+        padding: 60px 5%;
+    }
+    #cards3 {
+        width: 45%;
+        margin-left: 4%;
+        margin-bottom: 20px;
+        height: auto;
+        text-align: center;
+    }
+    footer {
+        height: auto;
+        padding-bottom: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 24px !important;
+    }
+    .navbar-nav {
+        text-align: center;
+    }
+    #login a, #login1 a {
+        padding-left: 0;
+    }
+    .navbar-nav li {
+        padding-left: 0;
+        margin-bottom: 5px;
+    }
+    header h4 {
+        font-size: 14px;
+        padding-top: 10px;
+    }
+    .carousel-inner, .carousel-inner img {
+        height: 400px !important;
+    }
+    .carousel-caption h5 {
+        font-size: 18px;
+    }
+    .one h1, .two h2, .three h1, .four h1, .reviews-title {
+        font-size: 30px;
+        padding-top: 20px;
+    }
+    #cards {
+        width: 90%;
+        margin-left: 5%;
+        height: 500px;
+    }
+    .row .col-lg-3 {
+        width: 100%;
+    }
+    .text h3 {
+        font-size: 24px;
+        padding-top: 15px;
+    }
+    .image img {
+        margin-top: 20px;
+        height: 75%;
+    }
+    .one button {
+        margin-left: 35%;
+        font-size: 16px;
+    }
+    #one-btn {
+        margin-left: 40%;
+        width: 140px !important;
+        height: 50px;
+        font-size: 20px;
+    }
+    .two h5 {
+        margin-left: 40px;
+        margin-right: 40px;
+        font-size: 16px;
+        padding-top: 20px;
+        line-height: 1.5;
+    }
+    .two button {
+        width: 180px;
+        height: 50px;
+        font-size: 18px;
+    }
+    #cards1 {
+        height: 350px;
+    }
+    .back, .front {
+        height: 350px;
+    }
+    .back img {
+        height: 350px;
+    }
+    .front h2 {
+        padding-top: 130px;
+        font-size: 35px;
+    }
+    /* Updated four section for mobile - now 2 columns */
+    .four .row {
+        max-width: 600px;
+    }
+    #cards2 {
+        width: 200px;
+        height: 150px;
+        margin: 10px;
+    }
+    /* Brand logos will now be 2 per row on mobile */
+    .four .col-lg-4 {
+        width: 50%;
+    }
+    .reviews-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .review-box {
+        width: 90%;
+        max-width: none;
+        margin-left: 0;
+        margin-bottom: 25px;
+    }
+    #cards3 {
+        width: 90%;
+        margin-left: 5%;
+        text-align: center;
+    }
+    #cards3 h2, #cards3 h4, #cards3 h5, #cards3 ul {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    #cards3 h4 {
+        padding-top: 20px;
+    }
+    footer .row .col-lg-3 {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 20px !important;
+        margin-left: 10px !important;
+    }
+    .carousel-inner, .carousel-inner img {
+        height: 300px !important;
+    }
+    .carousel-caption h5 {
+        font-size: 16px;
+    }
+    .one h1, .two h2, .three h1, .four h1, .reviews-title {
+        font-size: 26px;
+    }
+    #cards {
+        height: 450px;
+        margin-top: 20px;
+    }
+    .text h3 {
+        font-size: 22px;
+    }
+    .image img {
+        height: 70%;
+    }
+    .one button {
+        margin-left: 30%;
+        font-size: 14px;
+        padding: 5px 15px;
+    }
+    #one-btn {
+        margin-left: 35%;
+        width: 130px !important;
+        height: 45px;
+        font-size: 18px;
+    }
+    .two h5 {
+        margin-left: 20px;
+        margin-right: 20px;
+        font-size: 15px;
+    }
+    .two button {
+        width: 160px;
+        height: 45px;
+        font-size: 16px;
+    }
+    #cards1 {
+        height: 300px;
+        margin-top: 20px;
+    }
+    .back, .front {
+        height: 300px;
+    }
+    .back img {
+        height: 300px;
+    }
+    .front h2 {
+        padding-top: 110px;
+        font-size: 30px;
+    }
+    /* Updated four section for small mobile - now 2 columns */
+    .four .row {
+        max-width: 400px;
+    }
+    #cards2 {
+        width: 180px;
+        height: 130px;
+        margin: 8px;
+    }
+    /* Brand logos will now be 2 per row on small mobile */
+    .four .col-lg-4 {
+        width: 50%;
+    }
+    .review-box {
+        padding: 20px;
+    }
+    .review-box p {
+        font-size: 14px;
+    }
+    .review-box h4 {
+        font-size: 16px;
+    }
+    #cards3 {
+        width: 95%;
+        margin-left: 2.5%;
+    }
+    #cards3 h2 {
+        font-size: 24px;
+    }
+    #cards3 h4 {
+        font-size: 18px;
+    }
+    #cards3 h5 {
+        font-size: 16px;
+    }
+    .bottom p {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    header h4 {
+        font-size: 12px;
+    }
+    .carousel-inner, .carousel-inner img {
+        height: 250px !important;
+    }
+    .one h1, .two h2, .three h1, .four h1, .reviews-title {
+        font-size: 22px;
+    }
+    #cards {
+        height: 400px;
+    }
+    .text h3 {
+        font-size: 20px;
+    }
+    .image img {
+        height: 65%;
+        margin-top: 15px;
+    }
+    .one button {
+        margin-left: 25%;
+        font-size: 13px;
+    }
+    #one-btn {
+        margin-left: 30%;
+        width: 120px !important;
+        height: 40px;
+        font-size: 16px;
+    }
+    .two h5 {
+        font-size: 14px;
+    }
+    .two button {
+        width: 140px;
+        height: 40px;
+        font-size: 14px;
+    }
+    #cards1 {
+        height: 250px;
+    }
+    .back, .front {
+        height: 250px;
+    }
+    .back img {
+        height: 250px;
+    }
+    .front h2 {
+        padding-top: 90px;
+        font-size: 25px;
+    }
+    /* Updated four section for very small mobile - now 1 column */
+    .four .row {
+        max-width: 300px;
+    }
+    #cards2 {
+        width: 250px;
+        height: 160px;
+        margin: 10px 0;
+    }
+    /* Brand logos will now be 1 per row on very small mobile */
+    .four .col-lg-4 {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .review-box {
+        padding: 15px;
+    }
+    .navbar-nav li a {
+        font-size: 15px;
+    }
+}
+
+/* For extremely small screens */
+@media (max-width: 320px) {
+    #cards2 {
+        width: 200px;
+        height: 140px;
+    }
+    .front h2 {
+        font-size: 22px;
+    }
+    .one h1, .two h2, .three h1, .four h1, .reviews-title {
+        font-size: 20px;
+    }
+}
